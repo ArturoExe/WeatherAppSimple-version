@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CD6680902F1AC5FF00DB76F2 /* dummyData.json in Resources */ = {isa = PBXBuildFile; fileRef = CD66808F2F1AC5F900DB76F2 /* dummyData.json */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CD6680522F1A924D00DB76F2 /* CourseWeather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CourseWeather.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD66808F2F1AC5F900DB76F2 /* dummyData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = dummyData.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +39,7 @@
 			children = (
 				CD6680542F1A924D00DB76F2 /* CourseWeather */,
 				CD6680532F1A924D00DB76F2 /* Products */,
+				CD66808F2F1AC5F900DB76F2 /* dummyData.json */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CD6680902F1AC5FF00DB76F2 /* dummyData.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
